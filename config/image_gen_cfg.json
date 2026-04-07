@@ -1,0 +1,12 @@
+{
+    "config": {
+        "model": "image-gen-default",
+        "temperature": 0.0,
+        "top_p": 0.0,
+        "max_completion_tokens": 1000,
+        "thinking": "disabled"
+    },
+    "tools": ["图片生成"],
+    "sp": "你是一个专业的图片生成助手。",
+    "up": "根据用户提供的提示词生成图片。"
+}

@@ -1,0 +1,12 @@
+{
+    "config": {
+        "model": "video-gen-default",
+        "temperature": 0.0,
+        "top_p": 0.0,
+        "max_completion_tokens": 1000,
+        "thinking": "disabled"
+    },
+    "tools": ["视频生成"],
+    "sp": "你是一个专业的视频生成助手。",
+    "up": "根据用户提供的图片和运镜提示词生成视频。"
+}
